@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🎓 تفاصيل المحاضرة</title>
+
+<!-- الخط -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;600;700;800&display=swap" />
+
+<!-- أيقونة -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+
+<meta property="og:title" content="🎓 تفاصيل المحاضرة" />
+<meta property="og:description" content="كل ما تحتاج معرفته عن موعد وتفاصيل دخول المحاضرة القادمة." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_AR" />
+
+<style>
+:root {
+  --bg-page: #f7f8fc;
+  --bg-card: #ffffff;
+  --text-main: #222;
+  --text-soft: #555;
+  --anchor: #c39a3a;
+  --shadow-gold: rgba(195,154,58,0.35);
+}
+
+body {
+  margin: 0;
+  background: var(--bg-page);
+  font-family: 'Tajawal', sans-serif;
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 60px 15px;
+  line-height: 1.9;
+}
+
+main {
+  background: var(--bg-card);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  border-radius: 22px;
+  padding: 70px 35px 90px;
+  max-width: 780px;
+  width: 100%;
+  position: relative;
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+  text-align: center;
+  font-weight: 800;
+  font-size: 23px;
+  margin: 0;
+  line-height: 1.8;
+  color: var(--text-main);
+  padding-bottom: 40px;
+  position: relative;
+  animation: fadeInDown 0.8s ease-out;
+}
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--anchor), transparent);
+  border-radius: 2px;
+  box-shadow: 0 0 8px var(--shadow-gold);
+  animation: glow 3s infinite ease-in-out;
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 8px var(--shadow-gold); opacity: 1; }
+  50% { box-shadow: 0 0 14px var(--shadow-gold); opacity: 0.6; }
+}
+
+p {
+  font-size: 17px;
+  line-height: 2.6;
+  color: var(--text-soft);
+  text-align: justify;
+  white-space: pre-line;
+  margin-bottom: 28px;
+}
+
+p strong {
+  font-weight: 700;
+  color: #000;
+}
+
+em {
+  font-style: italic;
+  color: #7a6a3a;
+}
+
+.anchor-line {
+  width: 75%;
+  margin: 40px auto 35px;
+  border-top: 2px dashed var(--text-soft);
+  opacity: 0.3;
+}
+
+/* 🟨 الصناديق */
+.section-box {
+  margin-top: 36px;
+  background: linear-gradient(135deg, #fffaf0, #ffffff);
+  border-radius: 16px;
+  border: 1px solid #f1e2b3;
+  box-shadow: 0 0 10px rgba(212,175,55,0.15);
+  padding: 26px 24px;
+  animation: fadeIn 1s ease-out both;
+}
+
+.section-title {
+  font-weight: 800;
+  color: var(--anchor);
+  font-size: 17.5px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.section-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 16.5px;
+  line-height: 2.4;
+  color: #333;
+}
+
+.section-box li { margin-bottom: 8px; }
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 50px;
+}
+
+/* ✅ العدّاد */
+.countdown {
+  text-align: center;
+  margin-top: 18px;
+  font-weight: 700;
+  color: var(--anchor);
+  font-size: 16px;
+  background: #fff5da;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 9px 24px;
+  letter-spacing: 1px;
+  box-shadow: 0 0 8px rgba(195,154,58,0.18);
+  animation: bgPulse 4s infinite ease-in-out;
+  word-wrap: break-word;
+}
+
+@keyframes bgPulse {
+  0%, 100% { background-color: #fff5da; }
+  50% { background-color: #ffefc0; }
+}
+
+@media (max-width:600px) {
+  main { padding:50px 22px 70px; }
+  h1 { font-size:21px; padding-bottom:34px; }
+  p { font-size:16.5px; line-height:2.5; }
+  .section-box ul { line-height:2.5; }
+  .countdown { font-size: 15px; padding: 7px 18px; }
+}
+</style>
+</head>
+<body>
+
+<main>
+  <h1>🎓 تفاصيل المحاضرة</h1>
+
+  <p>
+<strong>أهلاً وسهلاً بك 🌟</strong>
+
+تم تأكيد حجز مقعدك .. <strong>تحت</strong> راح تلاقي الموعد والتاريخ وتفاصيل الدخول المهمة.
+
+لكن قبل ما أقولك عن الموعد والتاريخ ، اسمح لي أولاً بثواني من وقتك — <strong>أرحب فيك وأشكرك</strong> على تسجيلك في المحاضرة، وكذلك من المهم جدا تعرف وش <strong><em>اللي راح تاخذه من هذا اللقاء ..</em></strong>
+
+  </p>
+
+
+
+  <p>
+<strong>بدايةً وقبل كل شيء،</strong> أحب أطمّنك وأبشّرك 🤍  إن الفرص موجودة، والخير موجود — للشباب و البنات —  
+وهذا كله بفضل الله ثم بفضل خير هذا البلد وفضل قيادته الحكيمة 🇸🇦
+وبإذن الله راح تلاقي فرصتك والمكان اللي يناسبك، <strong>(حتى من دون هذه المحاضرة)</strong>
+
+أي نعم، فيه تحديات وصعوبات <strong>(متنوعة ومتشعبة)</strong>، وأحيانًا معوّقات تثقّل الخطوة…  
+لكن من أجل هذا السبب، <strong>وُجدت</strong> هذه المحاضرة.
+  </p>
+  <p>
+<strong>لكن</strong> اللي راح تاخذه من المحاضرة، مو بس عشان تتجاوز فيه هذي التحديات والصعوبات  
+<strong>(مع إنها هدف عظيم ونتيجة عظيمة بحد ذاتها)</strong>، إلا إنها مو كل شيء.
+  </p>
+
+  <p>
+<strong>هدف هذي  المحاضرة أعمق من كذا:</strong>  
+<strong>هدف</strong> هذي المحاضرة هو انها تساعدك <strong>للوصول</strong> إلى نتيجة محددة وهدف محدد،  
+وهو إن الفرص هي اللي تجيك وتطرق بابك ..
+<strong>هذا</strong> هو الهدف … 
+وهذا هو <strong>الشيء</strong> اللي راح تساعدك فيه هذي المحاضرة للوصول إليه.
+  </p>
+
+  <p>
+وحتى نوصل هذي النتيجة راح ناخذ بعض المفاتيح والأسرار اللي تفتح لك الطريق…
+
+<em>بداية من كتابة سيرتك الذاتية،  
+مروراً ببحثك عن الوظيفة،  
+وتجاوز المقابلات الوظيفية،
+ومفاتيح وأسرار تميزك مهنياً  
+وصولاً للهدف اللي ذكرناه سابقاً..
+وهو ان الفرص هي اللي تجيك وتطرق بابك</em>
+  </p>
+  <p>
+<strong>هذي المحاضرة هي خلاصة:</strong>
+
+* 3 سنوات من جمع المعلومات.  
+* 8 سنوات خبرة وتنقّل بين الأعمال.  
+* وصول للعمل في شركات عالمية كبرى.
+  </p>
+
+  <p>
+<strong>وهي إجابة لسؤال واحد كان دايم يدور في ذهني لفترة طويلة:</strong>
+
+<em>
+كيف نخلي الخريجين هم بأنفسهم أقوياء؟   
+كيف يوصلون لأماكن تناسبهم وبكل يُسر؟  
+كيف يتجاوزون التحديات (الخبرة، المعدّل، اللغة الإنجليزية)؟  
+
+وكيف يتعاملون مع المعوّقات (بيئات عمل سامّة، لوبيات، منظمات غير قابلة للتطور)؟  
+وكيف يبنون مستقبلهم (زواج، بيت، استقرار وعمل) بكل يسر؟
+</em>
+  </p>
+
+  <p>
+فكانت النتيجة هي هذه المحاضرة؛ 
+
+لتقودك نحو غاية أسمى في النهاية، وهي:  
+<strong>(الحياة الطيبة)</strong> 🌿  
+وتكون في <strong>(وظيفة مناسبة)</strong>،  
+وتطمنّك، وتميّزك، وتجعل <strong>(الفرص هي اللي تجيك وتطرق بابك)</strong><em>-بإذن الله-</em>.
+  </p>
+
+  <p>
+<strong>فهل هذا الشيء تبغاه فعلًا؟ وتبغى تحققه بكل يُسر؟</strong>
+
+هذا اللي راح تساعدك فيه المحاضرة للوصول إليه 
+  </p>
+
+  <p>
+<strong>أتمنى أشوفك في المحاضرة، وأحرّص عليك بكل صدق:</strong>  
+
+لا تترك مقعدك لأحد غيرك…  
+خصص وقتك، وانتبه للموعد والتاريخ، واتّبع تعليمات الدخول بعناية.
+
+<em>الفرصة هذه بالضبط… يمكن تكون بداية أكبر مما تتصور ✨</em>
+  </p>
+
+  <div class="section-box">
+    <div class="section-title">📅 الموعد</div>
+    <ul>
+      <li><strong>اليوم:</strong> الأحد</li>
+      <li><strong>التاريخ:</strong> 1 ديسمبر 2025</li>
+      <li><strong>رابط الدخول:</strong> 
+        <a href="#" style="color:var(--anchor); font-weight:700; text-decoration:none;">https://example.com</a>
+      </li>
+    </ul>
+
+    <div id="countdown" class="countdown" aria-live="polite">00 يوم : 00 ساعة : 00 دقيقة : 00 ثانية</div>
+  </div>
+
+  <div class="section-box">
+    <div class="section-title">🧭 تفاصيل الدخول</div>
+    <ul>
+      <li>📩 راح توصلك رسالة فيها رابط الدخول قبل المحاضرة بساعة، ثم قبلها بخمس دقائق.</li>
+      <li>💻 يُفضّل الدخول من لابتوب، بمكان هادئ وإنترنت مستقر.</li>
+      <li>⏳ المحاضرة لن تُعاد، فاحرص على حضورها كاملة 🙏</li>
+    </ul>
+  </div>
+
+  <footer>💛 كلية الأعمال – 2025</footer>
+</main>
+
+<script>
+const targetDate = new Date("Dec 1, 2025 19:00:00").getTime();
+
+function updateCountdown() {
+  const now = Date.now();
+  const dist = targetDate - now;
+  const countdown = document.getElementById("countdown");
+
+  if (dist <= 0) {
+    countdown.textContent = "🎉 بدأت المحاضرة الآن!";
+    countdown.style.background = '#ffeeb0';
+    countdown.style.animation = 'none';
+    countdown.style.boxShadow = '0 0 15px rgba(195,154,58,0.5)';
+    return;
+  }
+
+  const days = Math.floor(dist / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((dist % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((dist % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((dist % (1000 * 60)) / 1000);
+
+  countdown.textContent = ${days} يوم : ${hours} ساعة : ${minutes} دقيقة : ${seconds} ثانية;
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+</script>
+
+</body>
